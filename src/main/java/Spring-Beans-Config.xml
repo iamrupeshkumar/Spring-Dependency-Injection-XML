@@ -12,7 +12,8 @@
     <bean id="upi" class="com.rupeshkumar.UpiPayment"/>
     
     <bean id="billCollector" class="com.rupeshkumar.BillCollector">
-    	<property name="payment" ref="creditCard" ></property>
+    	<!-- <property name="payment" ref="creditCard" ></property> -->
+    	<constructor-arg name="payment" ref="upi"></constructor-arg>
     </bean>
 
 </beans>

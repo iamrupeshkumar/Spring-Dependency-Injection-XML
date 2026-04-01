@@ -9,6 +9,13 @@ public class BillCollector {
 		this.payment = payment;
 	}
 	
+	public BillCollector() {}
+	
+	public BillCollector(IPayment payment) {
+		System.out.println("constructor :: executed");
+		this.payment = payment;
+	}
+	
 	public void collectPayment(double amount) {
 		System.out.println("Injected :: " + payment.getClass().getName());
 		String status = payment.pay(amount);
